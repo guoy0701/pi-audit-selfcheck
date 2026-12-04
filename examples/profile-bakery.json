@@ -1,0 +1,18 @@
+{
+  "people": 3200,
+  "platform_only": false,
+  "platform_audited": false,
+  "certified": false,
+  "minors": false,
+  "under14": false,
+  "sensitive": false,
+  "joint": false,
+  "entrust": true,
+  "transfer": false,
+  "provide": false,
+  "auto_decision": false,
+  "publish": false,
+  "camera": true,
+  "public_info": false,
+  "crossborder": false
+}

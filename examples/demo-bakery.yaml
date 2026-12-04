@@ -1,0 +1,298 @@
+# 虚构示例，由 examples/make_demo.py 生成
+meta:
+  org: "街角面包坊（虚构示例）"
+  people: 3200
+  period: "2026-09-01 至 2026-12-31"
+  auditor: "王某（店长）"
+  signed_date: "2026-12-31"
+  remarks: "会员系统合同、隐私政策截图、摄像头提示牌照片放在共享盘“个保审计/2026”。"
+  created: "2026-12-04"
+profile:
+  people: 3200
+  platform_only: false
+  platform_audited: false
+  certified: false
+  minors: false
+  under14: false
+  sensitive: false
+  joint: false
+  entrust: true
+  transfer: false
+  provide: false
+  auto_decision: false
+  publish: false
+  camera: true
+  public_info: false
+  crossborder: false
+audit:
+  - no: 1
+    status: "合规"
+    subs:
+      一: "是"
+      二: "是"
+      三: "是"
+      四: "是"
+    note: ""
+    fix_due: ""
+    evidence: "小程序注册页勾选同意截图"
+  - no: 2
+    status: "合规"
+    subs:
+      一: "是"
+      二: "是"
+      三: "是"
+      四: "是"
+      五: "是"
+    note: ""
+    fix_due: ""
+    evidence: "《会员个人信息处理规则》v2"
+  - no: 3
+    status: "合规"
+    subs:
+      一: "是"
+      二: "是"
+      三: "是"
+      四: "是"
+      五: "是"
+      六: "不适用"
+    note: ""
+    fix_due: ""
+    evidence: "注册弹窗截图、门店公告照片"
+  - no: 4
+    status: "不适用"
+    subs:
+      一: "不适用"
+      二: "不适用"
+      三: "不适用"
+      四: "不适用"
+    note: "按画像预填：本单位无此类处理活动（如有请改）"
+    fix_due: ""
+    evidence: ""
+  - no: 5
+    status: "不合规"
+    subs:
+      一: "是"
+      二: "是"
+      三: "否"
+    note: "未对 SaaS 服务商做过定期检查。整改：每年要求服务商出具一次安全情况说明并存档。"
+    fix_due: "2027-02-28"
+    evidence: "与 SaaS 服务商的数据处理协议第4、7条"
+  - no: 6
+    status: "不适用"
+    note: "按画像预填：本单位无此类处理活动（如有请改）"
+    fix_due: ""
+    evidence: ""
+  - no: 7
+    status: "不适用"
+    subs:
+      一: "不适用"
+      二: "不适用"
+      三: "不适用"
+    note: "按画像预填：本单位无此类处理活动（如有请改）"
+    fix_due: ""
+    evidence: ""
+  - no: 8
+    status: "不适用"
+    subs:
+      一: "不适用"
+      二: "不适用"
+      三: "不适用"
+      四: "不适用"
+      五: "不适用"
+      六: "不适用"
+      七: "不适用"
+    note: "按画像预填：本单位无此类处理活动（如有请改）"
+    fix_due: ""
+    evidence: ""
+  - no: 9
+    status: "不适用"
+    subs:
+      一: "不适用"
+      二: "不适用"
+    note: "按画像预填：本单位无此类处理活动（如有请改）"
+    fix_due: ""
+    evidence: ""
+  - no: 10
+    status: "合规"
+    subs:
+      一: "是"
+      二: "是"
+      三: "是"
+    note: ""
+    fix_due: ""
+    evidence: "门口“视频监控区域”提示牌照片"
+  - no: 11
+    status: "不适用"
+    subs:
+      一: "不适用"
+      二: "不适用"
+      三: "不适用"
+      四: "不适用"
+      五: "不适用"
+    note: "按画像预填：本单位无此类处理活动（如有请改）"
+    fix_due: ""
+    evidence: ""
+  - no: 12
+    status: "不适用"
+    subs:
+      一: "不适用"
+      二: "不适用"
+      三: "不适用"
+      四: "不适用"
+      五: "不适用"
+      六: "不适用"
+      七: "不适用"
+    note: "按画像预填：本单位无此类处理活动（如有请改）"
+    fix_due: ""
+    evidence: ""
+  - no: 13
+    status: "不适用"
+    subs:
+      一: "不适用"
+      二: "不适用"
+      三: "不适用"
+    note: "按画像预填：本单位无此类处理活动（如有请改）"
+    fix_due: ""
+    evidence: ""
+  - no: 14
+    status: "不适用"
+    subs:
+      一: "不适用"
+      二: "不适用"
+      三: "不适用"
+      四: "不适用"
+      五: "不适用"
+    note: "按画像预填：本单位无此类处理活动（如有请改）"
+    fix_due: ""
+    evidence: ""
+  - no: 15
+    status: "合规"
+    subs:
+      一: "是"
+      二: "是"
+      三: "是"
+      四: "是"
+      五: "是"
+      六: "是"
+    note: ""
+    fix_due: ""
+    evidence: "注销账号流程截图"
+  - no: 16
+    status: "合规"
+    subs:
+      一: "是"
+      二: "是"
+      三: "是"
+    note: ""
+    fix_due: ""
+    evidence: "规则中写明店长电话 + 微信客服"
+  - no: 17
+    status: "合规"
+    subs:
+      一: "是"
+      二: "是"
+    note: ""
+    fix_due: ""
+    evidence: "同上"
+  - no: 18
+    status: "合规"
+    subs:
+      一: "是"
+      二: "是"
+      三: "是"
+      四: "是"
+      五: "是"
+      六: "是"
+      七: "是"
+      八: "是"
+      九: "不适用"
+      十: "不适用"
+      十一: "是"
+    note: ""
+    fix_due: ""
+    evidence: "《门店管理制度》第九章 个人信息保护"
+  - no: 19
+    status: "合规"
+    subs:
+      一: "是"
+      二: "是"
+      三: "是"
+    note: ""
+    fix_due: ""
+    evidence: "SaaS 后台权限设置截图：仅店长可导出"
+  - no: 20
+    status: "不合规"
+    subs:
+      一: "否"
+      二: "否"
+    note: "店员没有接受过个人信息保护培训。整改：每半年一次 30 分钟培训，签到留档。"
+    fix_due: "2027-01-31"
+    evidence: ""
+  - no: 21
+    status: "合规"
+    subs:
+      一: "是"
+      二: "是"
+      三: "是"
+      四: "是"
+      五: "是"
+    note: ""
+    fix_due: ""
+    evidence: "店长兼任，联系方式见处理规则"
+  - no: 22
+    status: "合规"
+    subs:
+      一: "是"
+      二: "是"
+      三: "是"
+      四: "是"
+    note: ""
+    fix_due: ""
+    evidence: "2026-08-20 影响评估表"
+  - no: 23
+    status: "合规"
+    subs:
+      一: "是"
+      二: "是"
+      三: "是"
+    note: ""
+    fix_due: ""
+    evidence: "《门店管理制度》第九章第5条 应急处置"
+  - no: 24
+    status: "不适用"
+    subs:
+      一: "不适用"
+      二: "不适用"
+      三: "不适用"
+    note: "审计期内未发生个人信息安全事件"
+    fix_due: ""
+    evidence: ""
+pia_meta:
+  assessor: "王某（店长）"
+  signed_date: "2026-08-20"
+pia:
+  - situation: 1
+    q1: "不适用"
+    q2: "不适用"
+    q3: "不适用"
+    remark: "按画像预填：无此类处理活动"
+  - situation: 2
+    q1: "不适用"
+    q2: "不适用"
+    q3: "不适用"
+    remark: "按画像预填：无此类处理活动"
+  - situation: 3
+    q1: "是"
+    q2: "有影响"
+    q3: "是"
+    remark: "委托 SaaS 存会员手机号和消费记录：影响程度低，风险为服务商泄露；措施：签数据处理协议、关闭导出、最小字段。"
+  - situation: 4
+    q1: "不适用"
+    q2: "不适用"
+    q3: "不适用"
+    remark: "按画像预填：无此类处理活动"
+  - situation: 5
+    q1: "不适用"
+    q2: "不适用"
+    q3: "不适用"
+    remark: "无"
